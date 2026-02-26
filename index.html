@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PixelBoost Digital — your growth partner for SEO, social media marketing, PPC ads, web development & content marketing. Let's boost your brand together!" />
+  <title>PixelBoost Digital — Grow Your Brand with Digital Marketing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle background canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="navbar__logo">⚡ PixelBoost</a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <!-- Floating draggable shapes -->
+    <div class="floating-shape shape-1" data-float></div>
+    <div class="floating-shape shape-2" data-float></div>
+    <div class="floating-shape shape-3" data-float></div>
+    <div class="floating-shape shape-4" data-float></div>
+    <div class="floating-shape shape-5" data-float></div>
+    <div class="floating-shape shape-6" data-float></div>
+
+    <div class="hero__content">
+      <span class="hero__badge">🚀 Digital Marketing That Works</span>
+      <h1 class="hero__title">
+        We Make Brands<br/><span>Impossible to Ignore</span>
+      </h1>
+      <p class="hero__desc">
+        Hey there! We're PixelBoost Digital — a scrappy team of marketers, designers & strategists who help startups and small businesses blow up online. No fluff, just results.
+      </p>
+      <a href="#contact" class="btn btn--primary" data-ripple>
+        Let's Grow Your Brand 🚀
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">Who We Are</h2>
+      <p class="section-subtitle reveal">We're not your typical marketing agency. We're your growth buddies.</p>
+
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__graphic">🎯</div>
+        </div>
+        <div class="about__text reveal">
+          <h3>Born to Boost Brands</h3>
+          <p>
+            We started PixelBoost because we saw too many awesome startups struggle with cookie-cutter marketing. Our approach? We get to know YOUR audience, craft strategies that actually click, and iterate fast.
+          </p>
+          <p>
+            Think of us as that one friend who always knows what's trending — except we also know how to turn trends into traffic (and traffic into customers). ✌️
+          </p>
+          <div class="about__stats">
+            <div>
+              <div class="about__stat-num">150+</div>
+              <div class="about__stat-label">Brands Boosted</div>
+            </div>
+            <div>
+              <div class="about__stat-num">3M+</div>
+              <div class="about__stat-label">Leads Generated</div>
+            </div>
+            <div>
+              <div class="about__stat-num">98%</div>
+              <div class="about__stat-label">Happy Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title reveal">What We Do</h2>
+      <p class="section-subtitle reveal">Full-stack digital marketing to help you dominate your space.</p>
+
+      <div class="services__grid">
+        <!-- SEO -->
+        <div class="service-card reveal">
+          <div class="service-card__icon">🔍</div>
+          <h3 class="service-card__title">SEO Optimization</h3>
+          <p class="service-card__desc">Get found on Google. We optimize your site's content, technical SEO, and backlinks to drive organic traffic that converts.</p>
+        </div>
+        <!-- SMM -->
+        <div class="service-card reveal">
+          <div class="service-card__icon">📱</div>
+          <h3 class="service-card__title">Social Media Marketing</h3>
+          <p class="service-card__desc">From Instagram reels to LinkedIn posts — we create scroll-stopping content and build communities around your brand.</p>
+        </div>
+        <!-- PPC -->
+        <div class="service-card reveal">
+          <div class="service-card__icon">💰</div>
+          <h3 class="service-card__title">PPC Advertising</h3>
+          <p class="service-card__desc">Google Ads, Facebook Ads, you name it. We run data-driven campaigns that maximize your ROI and minimize wasted spend.</p>
+        </div>
+        <!-- Web Dev -->
+        <div class="service-card reveal">
+          <div class="service-card__icon">🌐</div>
+          <h3 class="service-card__title">Website Development</h3>
+          <p class="service-card__desc">Beautiful, blazing-fast websites that look gorgeous on every device. We build sites that don't just look good — they convert.</p>
+        </div>
+        <!-- Content -->
+        <div class="service-card reveal">
+          <div class="service-card__icon">✍️</div>
+          <h3 class="service-card__title">Content Marketing</h3>
+          <p class="service-card__desc">Blog posts, email sequences, video scripts — we create compelling content that positions you as the go-to expert in your niche.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="why" id="why">
+    <div class="container">
+      <h2 class="section-title reveal">Why Choose Us?</h2>
+      <p class="section-subtitle reveal">We're different. Here's why brands stick with us.</p>
+
+      <div class="why__grid">
+        <div class="why-card reveal">
+          <div class="why-card__icon">⚡</div>
+          <h3 class="why-card__title">Lightning Fast</h3>
+          <p class="why-card__desc">We move fast. Expect results in weeks, not months. Speed is in our DNA.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card__icon">📊</div>
+          <h3 class="why-card__title">Data-Driven</h3>
+          <p class="why-card__desc">Every decision is backed by data. No guesswork, no "vibes" — just cold, hard numbers.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card__icon">🤝</div>
+          <h3 class="why-card__title">Transparent</h3>
+          <p class="why-card__desc">Weekly reports, open communication, no hidden fees. You always know where your money goes.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card__icon">🎨</div>
+          <h3 class="why-card__title">Creative AF</h3>
+          <p class="why-card__desc">We don't do boring. Every campaign is crafted to stand out and make people stop scrolling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <h2 class="section-title reveal">Our Work</h2>
+      <p class="section-subtitle reveal">Real results for real brands. Here are some of our favorite projects.</p>
+
+      <div class="portfolio__grid">
+        <div class="portfolio-card portfolio-card--1 reveal">
+          <div class="portfolio-card__bg"></div>
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__tag">SEO + Content</span>
+            <h3 class="portfolio-card__name">FreshBite Foods</h3>
+            <p class="portfolio-card__result">300% increase in organic traffic in 6 months</p>
+          </div>
+        </div>
+        <div class="portfolio-card portfolio-card--2 reveal">
+          <div class="portfolio-card__bg"></div>
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__tag">Social Media + PPC</span>
+            <h3 class="portfolio-card__name">UrbanFit Gym</h3>
+            <p class="portfolio-card__result">10K new members through targeted ad campaigns</p>
+          </div>
+        </div>
+        <div class="portfolio-card portfolio-card--3 reveal">
+          <div class="portfolio-card__bg"></div>
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__tag">Web Dev + Branding</span>
+            <h3 class="portfolio-card__name">NovaTech SaaS</h3>
+            <p class="portfolio-card__result">Complete rebrand resulting in 2x conversion rate</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title reveal">What Our Clients Say</h2>
+      <p class="section-subtitle reveal">Don't just take our word for it — hear from the brands we've helped grow.</p>
+
+      <div class="testimonials__slider reveal">
+        <div class="testimonials__track" id="testimonialTrack">
+          <!-- Slide 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"PixelBoost totally transformed our online presence. We went from invisible to page one on Google in just 4 months. These guys are legit!"</p>
+            <div class="testimonial-card__author">Sarah Chen</div>
+            <div class="testimonial-card__role">CEO, FreshBite Foods</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"Their social media game is unreal. Our engagement went through the roof and we gained 10K followers in two months. Highly recommend!"</p>
+            <div class="testimonial-card__author">Mike Rodriguez</div>
+            <div class="testimonial-card__role">Founder, UrbanFit Gym</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">"Working with PixelBoost was a game-changer. They redesigned our site and ran PPC ads that literally doubled our sign-ups overnight. Absolute legends."</p>
+            <div class="testimonial-card__author">Priya Sharma</div>
+            <div class="testimonial-card__role">Co-founder, NovaTech SaaS</div>
+          </div>
+        </div>
+        <div class="testimonials__dots" id="testimonialDots">
+          <button class="testimonials__dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="testimonials__dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="testimonials__dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Let's Chat</h2>
+      <p class="section-subtitle reveal">Ready to boost your brand? Drop us a message and we'll get back to you in 24 hours.</p>
+
+      <div class="contact__wrapper">
+        <div class="contact__info reveal">
+          <h3>Get in Touch</h3>
+          <p>We'd love to hear about your project. Fill out the form or reach us at any of the contacts below.</p>
+
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📧</span>
+            <span>hello@pixelboost.digital</span>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📞</span>
+            <span>+1 (555) 123-4567</span>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📍</span>
+            <span>San Francisco, CA</span>
+          </div>
+        </div>
+
+        <div class="contact__form-wrapper reveal">
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Jane Doe" required />
+              <span class="error-msg">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="e.g. jane@startup.com" required />
+              <span class="error-msg">Please enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your project…" required></textarea>
+              <span class="error-msg">Please enter your message</span>
+            </div>
+            <button type="submit" class="btn btn--primary" data-ripple>Send Message ✨</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="form-success__icon">🎉</div>
+            <p class="form-success__text">Message Sent!</p>
+            <p class="form-success__sub">We'll get back to you within 24 hours. Talk soon!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">⚡ PixelBoost Digital</div>
+          <p class="footer__brand-desc">Your growth partner in the digital frontier. We don't just market — we build brands that last.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Services</h4>
+          <ul>
+            <li><a href="#services">SEO Optimization</a></li>
+            <li><a href="#services">Social Media</a></li>
+            <li><a href="#services">PPC Advertising</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Content Marketing</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#portfolio">Case Studies</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        &copy; 2026 PixelBoost Digital. All rights reserved. Built with ❤️ and too much coffee.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
